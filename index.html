@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EXPENSIVE HUB | Premium Diecast Collection</title>
+<meta name="description" content="Shop premium diecast motorcycle and supercar miniature collectibles at Expensive Hub.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="sh.css">
+</head>
+<body>
+
+<div class="announcement">
+  THE ULTIMATE DESTINATION FOR DIECAST COLLECTORS
+</div>
+
+<header class="header">
+  <a href="#" class="logo">EXPENSIVE<span> HUB.</span></a>
+
+  <nav class="navigation">
+    <a href="#">HOME</a>
+    <a href="#collections">COLLECTIONS</a>
+    <a href="#shop">SHOP ALL</a>
+    <a href="#about">ABOUT</a>
+  </nav>
+
+  <div class="header-actions">
+    <button class="cart-button" onclick="openCart()">
+      BAG <span id="cartCount">0</span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="hero-content">
+    <p class="eyebrow">THE COLLECTOR'S GARAGE</p>
+    <h1>SMALL MACHINES.<br><span>BIG PASSION.</span></h1>
+    <p class="hero-description">
+      Discover extraordinary miniature motorcycles,
+      iconic supercars and premium diecast collectibles.
+      Your dream garage starts here.
+    </p>
+    <a href="#shop" class="gold-button">EXPLORE COLLECTION →</a>
+  </div>
+</section>
+
+<section class="trust-strip">
+  <div>🏍️ PREMIUM BIKE MODELS</div>
+  <div>🏎️ ICONIC SUPERCARS</div>
+  <div>⭐ COLLECTOR'S EDITION</div>
+  <div>📦 CAREFUL PACKAGING</div>
+</section>
+
+<section class="section" id="collections">
+  <div class="section-heading">
+    <p class="eyebrow">FIND YOUR DREAM MACHINE</p>
+    <h2>SHOP COLLECTIONS</h2>
+    <p>Choose your favourite world of miniature machines.</p>
+  </div>
+
+  <div class="collection-grid">
+    <a href="#shop" class="collection bike-collection"
+       onclick="selectCollection('Bike')">
+      <div>
+        <p class="eyebrow">TWO WHEEL LEGENDS</p>
+        <h3>BIKE MODELS</h3>
+        <span>EXPLORE BIKES →</span>
+      </div>
+    </a>
+
+    <a href="#shop" class="collection car-collection"
+       onclick="selectCollection('Supercar')">
+      <div>
+        <p class="eyebrow">FOUR WHEEL ICONS</p>
+        <h3>SUPERCARS</h3>
+        <span>EXPLORE CARS →</span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="section shop-section" id="shop">
+
+  <div class="shop-header">
+    <div>
+      <p class="eyebrow">THE EXCLUSIVE GARAGE</p>
+      <h2>OUR COLLECTION</h2>
+      <p id="productCount">Discover your next collectible.</p>
+    </div>
+
+    <div class="search-sort">
+      <input type="search" id="searchInput"
+             placeholder="Search your dream model...">
+      <select id="sortSelect">
+        <option value="featured">Featured</option>
+        <option value="low">Price: Low to High</option>
+        <option value="high">Price: High to Low</option>
+        <option value="az">Name: A to Z</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="filter-layout">
+
+    <aside class="sidebar">
+      <h3>CATEGORIES</h3>
+
+      <button class="filter-btn active" data-category="All">All Products</button>
+      <button class="filter-btn" data-category="Bike">Motorcycles</button>
+      <button class="filter-btn" data-category="Supercar">Supercars</button>
+      <button class="filter-btn" data-category="Classic">Classic Cars</button>
+      <button class="filter-btn" data-category="Luxury">Luxury Cars</button>
+
+      <hr>
+
+      <h3>SCALE</h3>
+      <label><input type="checkbox" class="scale-filter" value="1:12"> 1:12</label>
+      <label><input type="checkbox" class="scale-filter" value="1:18"> 1:18</label>
+      <label><input type="checkbox" class="scale-filter" value="1:24"> 1:24</label>
+      <label><input type="checkbox" class="scale-filter" value="1:64"> 1:64</label>
+
+      <hr>
+
+      <h3>PRICE RANGE</h3>
+      <select id="priceFilter">
+        <option value="all">All prices</option>
+        <option value="1000">Under ₹1,000</option>
+        <option value="2000">₹1,000 - ₹2,000</option>
+        <option value="4000">₹2,000 - ₹4,000</option>
+        <option value="4001">Above ₹4,000</option>
+      </select>
+
+      <button class="reset-button" id="resetFilters">RESET FILTERS</button>
+    </aside>
+
+    <div class="catalogue">
+      <div class="catalogue-top">
+        <span id="showingText">Showing all models</span>
+        <span>PREMIUM COLLECTION</span>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </div>
+
+  </div>
+</section>
+
+<section class="about-section section" id="about">
+  <div>
+    <p class="eyebrow">MORE THAN JUST MINIATURES</p>
+    <h2>BUILT FOR<br><span>TRUE COLLECTORS.</span></h2>
+    <p>
+      Expensive Hub celebrates the art of automotive collecting.
+      From legendary superbikes to extraordinary hypercars,
+      find your next miniature masterpiece.
+    </p>
+    <a href="#shop" class="gold-button">DISCOVER MORE →</a>
+  </div>
+</section>
+
+<section class="features section">
+  <div class="feature">
+    <span>🏆</span>
+    <h3>CURATED COLLECTION</h3>
+    <p>Explore an extensive catalogue of miniature models.</p>
+  </div>
+  <div class="feature">
+    <span>📦</span>
+    <h3>CAREFUL PACKAGING</h3>
+    <p>Collector-conscious packing and handling.</p>
+  </div>
+  <div class="feature">
+    <span>🏎️</span>
+    <h3>AMAZING VARIETY</h3>
+    <p>Motorcycles, hypercars and classic models.</p>
+  </div>
+  <div class="feature">
+    <span>❤️</span>
+    <h3>COLLECTOR COMMUNITY</h3>
+    <p>A home for miniature automotive enthusiasts.</p>
+  </div>
+</section>
+
+<section class="newsletter">
+  <p class="eyebrow">JOIN THE CLUB</p>
+  <h2>STAY IN THE FAST LANE.</h2>
+  <p>Discover new arrivals and exclusive collectibles.</p>
+  <form id="newsletterForm">
+    <input type="email" placeholder="Enter your email" required>
+    <button type="submit">SUBSCRIBE</button>
+  </form>
+</section>
+
+</main>
+
+<footer>
+  <div>
+    <a href="#" class="logo">EXPENSIVE<span> HUB.</span></a>
+    <p>Your dream garage. Your passion. Your collection.</p>
+  </div>
+  <div>
+    <h3>QUICK LINKS</h3>
+    <a href="#">Home</a>
+    <a href="#collections">Collections</a>
+    <a href="#shop">Shop</a>
+  </div>
+  <div>
+    <h3>INFORMATION</h3>
+    <a href="#">Shipping policy</a>
+    <a href="#">Returns</a>
+    <a href="#">Privacy policy</a>
+  </div>
+  <div>
+    <h3>FOLLOW US</h3>
+    <a href="#">Instagram</a>
+    <a href="#">Facebook</a>
+    <a href="#">YouTube</a>
+  </div>
+</footer>
+
+<div class="copyright">
+  © 2026 EXPENSIVE HUB. ALL RIGHTS RESERVED.
+</div>
+
+<!-- SHOPPING CART -->
+
+<div class="cart-overlay" id="cartOverlay">
+  <div class="cart-drawer">
+    <div class="cart-heading">
+      <h2>YOUR BAG</h2>
+      <button onclick="closeCart()">×</button>
+    </div>
+
+    <div id="cartItems"></div>
+
+    <div class="cart-total">
+      <span>SUBTOTAL</span>
+      <strong id="cartTotal">₹0</strong>
+    </div>
+
+    <button class="checkout-button" onclick="checkout()">
+      PROCEED TO CHECKOUT →
+    </button>
+    <p class="cart-note">Taxes and shipping calculated at checkout.</p>
+  </div>
+</div>
+
+<script src="car.js"></script>
+</body>
+</html>
